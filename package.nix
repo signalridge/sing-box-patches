@@ -9,7 +9,7 @@
 }:
 
 let
-  version = "1.14.4";
+  version = "1.14.6";
 in
 buildGoModule {
   pname = "sing-box";
@@ -19,10 +19,10 @@ buildGoModule {
     owner = "SagerNet";
     repo = "sing-box";
     tag = "v${version}";
-    hash = "sha256-1tP0gXUTLGVR32c11nypsZSx2FtBOmKMTJkt+7j/fJU=";
+    hash = "sha256-ljSllUK2d2cbemUhvdokdC7ULIfWW8o0k076yJ0fedY=";
   };
 
-  vendorHash = "sha256-xZWWzvyTrbaxqHG1UdKOVLOd5dPf9z6JfPJf3WeTm5Y=";
+  vendorHash = "sha256-Vsqy2G/HJ9Kzoek3yciJPoOqRyH0b24rWNxQXCnjuZw=";
 
   subPackages = [ "cmd/sing-box" ];
 

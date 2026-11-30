@@ -6,7 +6,7 @@ Go dependencies, as a Nix flake and as release archives.
 | | |
 |---|---|
 | sing-box | `1.14.4` |
-| sing-openconnect | `cbd68c45de58` (pinned by sing-box's `go.mod`) |
+| sing-openconnect | `f641df2c35c6` (pinned by sing-box's `go.mod`) |
 | Build tags | upstream's, minus `with_naive_outbound` (needs cgo) |
 
 ## Patches
